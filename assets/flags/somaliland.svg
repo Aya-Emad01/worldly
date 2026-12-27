@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+<rect width="600" height="400" fill="#fff"/>
+<rect width="600" height="133" fill="#006D21"/>
+<rect y="267" width="600" height="133" fill="#CE1126"/>
+<text x="300" y="92" font-family="serif" font-size="52" fill="#fff" text-anchor="middle">لا إله إلا الله محمد رسول الله</text>
+<polygon fill="#000" points="300,168 309,196 338,196 314,213 323,241 300,224 277,241 286,213 262,196 291,196"/>
+</svg>

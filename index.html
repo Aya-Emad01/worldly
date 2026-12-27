@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WORLDLY - أطلس العالم التفاعلي</title>
+<meta name="description" content="أطلس تفاعلي لدول العالم: جغرافيا وسكان وتاريخ وسياسة واقتصاد وثقافة، بالعربية والإنجليزية، وكل معلومة مع مصدرها.">
+<meta name="color-scheme" content="dark">
+<meta property="og:title" content="WORLDLY - أطلس العالم التفاعلي">
+<meta property="og:description" content="خريطة تفاعلية لدول العالم، وملفات مكتوبة بالعربية والإنجليزية، كل معلومة مع مصدرها.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23080e1c'/%3E%3Ccircle cx='16' cy='16' r='9' fill='none' stroke='%2348a9ff' stroke-width='2'/%3E%3Cellipse cx='16' cy='16' rx='4' ry='9' fill='none' stroke='%23d8b76a' stroke-width='1.6'/%3E%3C/svg%3E">
+<link rel="manifest" href="manifest.webmanifest?v=20261227002906">
+<meta name="theme-color" content="#080e1c">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/icons/apple-touch-icon.png?v=20261227002906">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="WORLDLY">
+<link rel="stylesheet" href="assets/fonts/fonts.css?v=20261227002906">
+<link rel="stylesheet" href="styles.css?v=20261227002906">
+</head>
+<body>
+<div id="app"></div>
+<noscript>
+  <div style="padding:24px;max-width:640px;margin:0 auto">
+    <h1>WORLDLY</h1>
+    <p>هذه الصفحة تحتاج JavaScript لعرض الخريطة والملفات. / This page needs JavaScript to show the map and the profiles.</p>
+  </div>
+</noscript>
+<script src="data/geo.js?v=20261227002906"></script>
+<script src="data/profiles-1.js?v=20261227002906"></script>
+<script src="data/profiles-2.js?v=20261227002906"></script>
+<script src="data/numbers.js?v=20261227002906"></script>
+<script src="data/egypt.js?v=20261227002906"></script>
+<script src="data/palestine.js?v=20261227002906"></script>
+<script src="data/facts.js?v=20261227002906"></script>
+<script src="data/profiles-3.js?v=20261227002906"></script>
+<script src="data/profiles-auto-1.js?v=20261227002906"></script>
+<script src="data/profiles-auto-2.js?v=20261227002906"></script>
+<script src="data/profiles-auto-3.js?v=20261227002906"></script>
+<script src="data/profiles-auto-4.js?v=20261227002906"></script>
+<script src="data/profiles-auto-5.js?v=20261227002906"></script>
+<script src="data/profiles-auto-6.js?v=20261227002906"></script>
+<script src="data/profiles-auto-7.js?v=20261227002906"></script>
+<script src="data/profiles-auto-8.js?v=20261227002906"></script>
+<script src="data/profiles-auto-9.js?v=20261227002906"></script>
+<script src="data/profiles-auto-10.js?v=20261227002906"></script>
+<script src="data/profiles-auto-11.js?v=20261227002906"></script>
+<script src="data/profiles-auto-12.js?v=20261227002906"></script>
+<script src="data/profiles-auto-13.js?v=20261227002906"></script>
+<script src="data/profiles-auto-14.js?v=20261227002906"></script>
+<script src="data/profiles-auto-15.js?v=20261227002906"></script>
+<script src="data/profiles-auto-16.js?v=20261227002906"></script>
+<script src="data/profiles-auto-17.js?v=20261227002906"></script>
+<script src="data/profiles-auto-18.js?v=20261227002906"></script>
+<script src="data/profiles-auto-19.js?v=20261227002906"></script>
+<script src="data/profiles-auto-20.js?v=20261227002906"></script>
+<script src="data/profiles-auto-21.js?v=20261227002906"></script>
+<script src="data/profiles-auto-22.js?v=20261227002906"></script>
+<script src="data/profiles-auto-23.js?v=20261227002906"></script>
+<script src="data/profiles-auto-24.js?v=20261227002906"></script>
+<script src="data/profiles-auto-25.js?v=20261227002906"></script>
+<script src="data/profiles-deep-1.js?v=20261227002906"></script>
+<script src="data/photos.js?v=20261227002906"></script>
+<script src="globe.js?v=20261227002906"></script>
+<script src="app.js?v=20261227002906"></script>
+<script>
+(function () {
+  if (!('serviceWorker' in navigator)) return;
+  var hadController = !!navigator.serviceWorker.controller;
+  var reloaded = false;
+  navigator.serviceWorker.addEventListener('controllerchange', function () {
+    if (!hadController || reloaded) return;
+    reloaded = true;
+    location.reload();
+  });
+  window.addEventListener('load', function () {
+    navigator.serviceWorker.register('sw.js?v=20261227002906').then(function (reg) {
+      if (reg && reg.update) reg.update();
+    }).catch(function () {});
+  });
+})();
+</script>
+
+</body>
+</html>
