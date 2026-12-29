@@ -438,7 +438,7 @@
     if (!code) {
       return '<span class="' + cls + ' flag-mono" aria-hidden="true">' + esc(p.iso2 === "-99" ? "•" : p.iso2) + "</span>";
     }
-    var src = "assets/flags/" + code + ".svg?v=20261227002906";
+    var src = "assets/flags/" + code + ".svg?v=20261228140114";
     return '<img class="' + cls + '" src="' + src + '" alt="" width="40" height="26" loading="lazy" decoding="async">';
   }
 
@@ -469,7 +469,7 @@
     if (outLoading) return;
     outLoading = true;
     var el = document.createElement("script");
-    el.src = "data/outlines.js?v=20261227002906";
+    el.src = "data/outlines.js?v=20261228140114";
     el.onload = function () {
       outLoading = false;
       OUT = window.WORLDLY_OUTLINES || {};
@@ -497,7 +497,7 @@
     if (egyGeoLoading) return;
     egyGeoLoading = true;
     var el = document.createElement("script");
-    el.src = "data/egypt-geo.js?v=20261227002906";
+    el.src = "data/egypt-geo.js?v=20261228140114";
     el.onload = function () {
       egyGeoLoading = false;
       EGGEO = window.WORLDLY_EGYPT_GEO || {};
@@ -515,7 +515,7 @@
     if (divLoading) return;
     divLoading = true;
     var el = document.createElement("script");
-    el.src = "data/divisions.js?v=20261227002906";
+    el.src = "data/divisions.js?v=20261228140114";
     el.onload = function () {
       divLoading = false;
       DIV = window.WORLDLY_DIVISIONS || {};

@@ -55,6 +55,14 @@ window.WORLDLY_PHOTOS = {
 "page": "https://commons.wikimedia.org/wiki/File:Wallblake_House,_The_Valley.jpg",
 "source": "Wikimedia Commons"
 },
+"antarctica": {
+"artist": "Christopher Michel",
+"file": "assets/photos/antarctica.jpg",
+"license": "CC BY 2.0",
+"licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:091201_orca_5496_(4172638043).jpg",
+"source": "Wikimedia Commons"
+},
 "antigua-and-barbuda": {
 "artist": "Roberto Faccenda",
 "file": "assets/photos/antigua-and-barbuda.jpg",
@@ -109,6 +117,14 @@ window.WORLDLY_PHOTOS = {
 "license": "CC BY-SA 4.0",
 "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:Qız_qalası_ümumi_2016.jpg",
+"source": "Wikimedia Commons"
+},
+"bahrain": {
+"artist": "Martin Falbisoner",
+"file": "assets/photos/bahrain.jpg",
+"license": "CC BY-SA 4.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Bahrain_Fort_March_2015.JPG",
 "source": "Wikimedia Commons"
 },
 "bangladesh": {
@@ -207,6 +223,14 @@ window.WORLDLY_PHOTOS = {
 "page": "https://commons.wikimedia.org/wiki/File:Cidade_Maravilhosa.jpg",
 "source": "Wikimedia Commons"
 },
+"british-indian-ocean-territory": {
+"artist": "The Official CTBTO Photostream",
+"file": "assets/photos/british-indian-ocean-territory.jpg",
+"license": "CC BY 2.0",
+"licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Hydroacoustic_Station_HA08_-_Flickr_-_The_Official_CTBTO_Photostream_(1).jpg",
+"source": "Wikimedia Commons"
+},
 "british-virgin-islands": {
 "artist": "Photo: Henry A-W ( Henry aw 23:34, 10 July 2006 (UTC))",
 "file": "assets/photos/british-virgin-islands.jpg",
@@ -285,6 +309,14 @@ window.WORLDLY_PHOTOS = {
 "license": "CC BY 3.0",
 "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
 "page": "https://commons.wikimedia.org/wiki/File:96-124_S_Church_St,_George_Town,_Cayman_Islands_-_panoramio_(1).jpg",
+"source": "Wikimedia Commons"
+},
+"central-african-republic": {
+"artist": "Department of State. Office of the Undersecretary for Management. Bureau of Overseas Buildings Operations. (2001)",
+"file": "assets/photos/central-african-republic.jpg",
+"license": "Public domain",
+"licenseUrl": "",
+"page": "https://commons.wikimedia.org/wiki/File:Bangui_-_Chancery_Office_Building_-_1986_-_DPLA_-_5ed69aff185ac9ab9aeb6aaf350615d8.jpg",
 "source": "Wikimedia Commons"
 },
 "chad": {
@@ -479,6 +511,22 @@ window.WORLDLY_PHOTOS = {
 "page": "https://commons.wikimedia.org/wiki/File:Parliament_building_of_Eswatini,_Lobamba.jpg",
 "source": "Wikimedia Commons"
 },
+"ethiopia": {
+"artist": "Jialiang Gao www.peace-on-earth.org",
+"file": "assets/photos/ethiopia.jpg",
+"license": "CC BY-SA 3.0",
+"licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Bete_Giyorgis_Lalibela_Ethiopia.jpg",
+"source": "Wikimedia Commons"
+},
+"falkland-islands": {
+"artist": "User:Tom L-C edit by User:TSP",
+"file": "assets/photos/falkland-islands.jpg",
+"license": "CC BY-SA 3.0",
+"licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Aerial_photo_Port_Stanley_edit.jpg",
+"source": "Wikimedia Commons"
+},
 "faroe-islands": {
 "artist": "PanWoyteczek",
 "file": "assets/photos/faroe-islands.jpg",
@@ -541,6 +589,14 @@ window.WORLDLY_PHOTOS = {
 "license": "CC BY-SA 4.0",
 "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:Libreville_frond_de_mer.jpg",
+"source": "Wikimedia Commons"
+},
+"georgia": {
+"artist": "Vyacheslav Argenberg",
+"file": "assets/photos/georgia.jpg",
+"license": "CC BY 2.0",
+"licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Akhali_Athoni,_Abkhazeti,_Georgia_—_Akhali_Athoni_Cave.jpg",
 "source": "Wikimedia Commons"
 },
 "germany": {
@@ -935,6 +991,14 @@ window.WORLDLY_PHOTOS = {
 "page": "https://commons.wikimedia.org/wiki/File:Rehendi_Suite_Deck_(Service).jpg",
 "source": "Wikimedia Commons"
 },
+"mali": {
+"artist": "Annabel Symington",
+"file": "assets/photos/mali.jpg",
+"license": "CC BY 2.0",
+"licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Flickr_-_stringer_bel_-_The_road_to_Timbuktu,_Mali.jpg",
+"source": "Wikimedia Commons"
+},
 "malta": {
 "artist": "Olga Prystai",
 "file": "assets/photos/malta.jpg",
@@ -1143,6 +1207,14 @@ window.WORLDLY_PHOTOS = {
 "page": "https://commons.wikimedia.org/wiki/File:Church_of_St._John_at_Kaneo_6.jpg",
 "source": "Wikimedia Commons"
 },
+"northern-mariana-islands": {
+"artist": "Abasaa",
+"file": "assets/photos/northern-mariana-islands.jpg",
+"license": "Public domain",
+"licenseUrl": "",
+"page": "https://commons.wikimedia.org/wiki/File:Banzai_Cliff_Cenotaphs1.JPG",
+"source": "Wikimedia Commons"
+},
 "norway": {
 "artist": "User:BIL",
 "file": "assets/photos/norway.jpg",
@@ -1207,6 +1279,22 @@ window.WORLDLY_PHOTOS = {
 "page": "https://commons.wikimedia.org/wiki/File:Jesús_de_Tavarangüe.JPG",
 "source": "Wikimedia Commons"
 },
+"people-s-republic-of-china": {
+"artist": "The United States Army Band",
+"file": "assets/photos/people-s-republic-of-china.jpg",
+"license": "CC BY 2.0",
+"licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:0B6X7584_(8199458257).jpg",
+"source": "Wikimedia Commons"
+},
+"peru": {
+"artist": "Elemaki",
+"file": "assets/photos/peru.jpg",
+"license": "CC BY-SA 2.5",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+"page": "https://commons.wikimedia.org/wiki/File:05.Mirador,_la_Cruz_del_Condor,_cañón_del_Colca_(34).JPG",
+"source": "Wikimedia Commons"
+},
 "philippines": {
 "artist": "Watersanitationandsupply",
 "file": "assets/photos/philippines.jpg",
@@ -1245,6 +1333,14 @@ window.WORLDLY_PHOTOS = {
 "license": "CC BY-SA 3.0",
 "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
 "page": "https://commons.wikimedia.org/wiki/File:2013_Old_San_Juan_01.JPG",
+"source": "Wikimedia Commons"
+},
+"qatar": {
+"artist": "P. Hughes",
+"file": "assets/photos/qatar.jpg",
+"license": "CC BY 4.0",
+"licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Qatar_-_Al_Zubarah_Fort_01.jpg",
 "source": "Wikimedia Commons"
 },
 "republic-of-the-congo": {
@@ -1295,12 +1391,28 @@ window.WORLDLY_PHOTOS = {
 "page": "https://commons.wikimedia.org/wiki/File:Gustavia_Harbor,_Saint-Barthélemy.jpg",
 "source": "Wikimedia Commons"
 },
+"saint-helena": {
+"artist": "---=XEON=---",
+"file": "assets/photos/saint-helena.jpg",
+"license": "CC BY 3.0",
+"licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:A_Little_World_-_panoramio.jpg",
+"source": "Wikimedia Commons"
+},
 "saint-kitts-and-nevis": {
 "artist": "Arya sarhan",
 "file": "assets/photos/saint-kitts-and-nevis.jpg",
 "license": "CC BY-SA 4.0",
 "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:Port-st-kitts-basseterre-01.jpg",
+"source": "Wikimedia Commons"
+},
+"saint-lucia": {
+"artist": "Shawn from Airdrie, Canada",
+"file": "assets/photos/saint-lucia.jpg",
+"license": "CC BY-SA 2.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Dennery_Bay,_St_Lucia_(4870350272).jpg",
 "source": "Wikimedia Commons"
 },
 "saint-martin": {
@@ -1317,6 +1429,22 @@ window.WORLDLY_PHOTOS = {
 "license": "CC BY 4.0",
 "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:2022-09-21_01_SUROIT_(SUROÎT)_–_IMO_9803261_–_St._Pierre_&_Miquelon.jpg",
+"source": "Wikimedia Commons"
+},
+"saint-vincent-and-the-grenadines": {
+"artist": "FishSpeaker",
+"file": "assets/photos/saint-vincent-and-the-grenadines.jpg",
+"license": "CC BY 3.0",
+"licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Tobago_Cays_Rainbow_-_panoramio.jpg",
+"source": "Wikimedia Commons"
+},
+"samoa": {
+"artist": "Rickard Törnblad",
+"file": "assets/photos/samoa.jpg",
+"license": "CC BY-SA 4.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:To_Sua_Ocean_Trench%2C_Upolu%2C_Samoa_-_August_2016.jpg",
 "source": "Wikimedia Commons"
 },
 "san-marino": {
@@ -1357,6 +1485,22 @@ window.WORLDLY_PHOTOS = {
 "license": "CC BY-SA 4.0",
 "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:Anse_Cocos-La_Digue-Seychelles.jpg",
+"source": "Wikimedia Commons"
+},
+"sierra-leone": {
+"artist": "sierra-leone143",
+"file": "assets/photos/sierra-leone.jpg",
+"license": "CC BY 2.0",
+"licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Mount_Bintumani_1992_or_93_(2).jpg",
+"source": "Wikimedia Commons"
+},
+"singapore": {
+"artist": "Shuicai",
+"file": "assets/photos/singapore.jpg",
+"license": "CC BY-SA 3.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Bukit_Chermin_-_panoramio.jpg",
 "source": "Wikimedia Commons"
 },
 "sint-maarten": {
@@ -1455,6 +1599,22 @@ window.WORLDLY_PHOTOS = {
 "page": "https://commons.wikimedia.org/wiki/File:Hikkaduwa_beach_beauty.jpg",
 "source": "Wikimedia Commons"
 },
+"sudan": {
+"artist": "COSV",
+"file": "assets/photos/sudan.jpg",
+"license": "CC BY-SA 3.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:COSV_-_Darfur_2006_-_Contesto.jpg",
+"source": "Wikimedia Commons"
+},
+"suriname": {
+"artist": "Mark Ahsmann",
+"file": "assets/photos/suriname.jpg",
+"license": "CC BY-SA 3.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Afobaka_dam_III.JPG",
+"source": "Wikimedia Commons"
+},
 "sweden": {
 "artist": "W. Bulach",
 "file": "assets/photos/sweden.jpg",
@@ -1543,6 +1703,14 @@ window.WORLDLY_PHOTOS = {
 "page": "https://commons.wikimedia.org/wiki/File:Royal_Palace,_Nuku'alofa,_Nov_18.jpg",
 "source": "Wikimedia Commons"
 },
+"trinidad-and-tobago": {
+"artist": "Andy from Pittsburgh, United States",
+"file": "assets/photos/trinidad-and-tobago.jpg",
+"license": "CC BY 2.0",
+"licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Grande_Riviere_Trinidad.jpg",
+"source": "Wikimedia Commons"
+},
 "tunisia": {
 "artist": "Hajotthu 14:41, 22. Feb. 2009 (CET)",
 "file": "assets/photos/tunisia.jpg",
@@ -1557,6 +1725,14 @@ window.WORLDLY_PHOTOS = {
 "license": "CC BY-SA 3.0",
 "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
 "page": "https://commons.wikimedia.org/wiki/File:Pamukkale_30.jpg",
+"source": "Wikimedia Commons"
+},
+"turkish-republic-of-northern-cyprus": {
+"artist": "Vadim Indeikin",
+"file": "assets/photos/turkish-republic-of-northern-cyprus.jpg",
+"license": "CC BY-SA 3.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:300_летний_эвкалипт._Фамагуста._Северный_Кипр._Июнь_2012_-_panoramio.jpg",
 "source": "Wikimedia Commons"
 },
 "turkmenistan": {
@@ -1685,6 +1861,14 @@ window.WORLDLY_PHOTOS = {
 "license": "CC BY-SA 2.0",
 "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
 "page": "https://commons.wikimedia.org/wiki/File:287_Place_Sagato_Soane_le_lendemain_de_la_fête_du_territoire_2017_(36269295603).jpg",
+"source": "Wikimedia Commons"
+},
+"western-sahara": {
+"artist": "Andrew Szabo",
+"file": "assets/photos/western-sahara.jpg",
+"license": "Public domain",
+"licenseUrl": "",
+"page": "https://commons.wikimedia.org/wiki/File:Tropicofcancer.jpg",
 "source": "Wikimedia Commons"
 },
 "yemen": {
